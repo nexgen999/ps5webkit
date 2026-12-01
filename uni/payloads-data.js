@@ -17,8 +17,8 @@ window.PAYLOAD_MODEL = {
               "desc": ""
             },
             {
-              "title": "pldmgr_v0.6.3",
-              "name": "pldmgr_v0.6.3.elf",
+              "title": "pldmgr_v0.6.5",
+              "name": "pldmgr_v0.6.5.elf",
               "desc": ""
             },
             {
@@ -54,8 +54,33 @@ window.PAYLOAD_MODEL = {
               "desc": ""
             },
             {
+              "title": "kstuff-dr-1.15-test1",
+              "name": "kstuff-dr-1.15-test1.elf",
+              "desc": ""
+            },
+            {
               "title": "kstuff-1.15-dr-test4",
               "name": "kstuff-1.15-dr-test4.elf",
+              "desc": ""
+            },
+            {
+              "title": "kstuff-1.15-dr-test6a",
+              "name": "kstuff-1.15-dr-test6a.elf",
+              "desc": ""
+            },
+            {
+              "title": "kstuff-1.15-dr-test6-stable",
+              "name": "kstuff-1.15-dr-test6-stable.elf",
+              "desc": ""
+            },
+            {
+              "title": "kstuff-ng_v1.00",
+              "name": "kstuff-ng_v1.00.elf",
+              "desc": ""
+            },
+            {
+              "title": "kstuff-ng_v1.01",
+              "name": "kstuff-ng_v1.01.elf",
               "desc": ""
             }
           ]
