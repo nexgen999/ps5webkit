@@ -15,8 +15,18 @@
               "desc": ""
             },
             {
+              "title": "ps5-unified-autoloader-v0.1.8-eb06156",
+              "name": "ps5-unified-autoloader-v0.1.8-eb06156.elf",
+              "desc": ""
+            },
+            {
               "title": "pldmgr_v0.6.5",
               "name": "pldmgr_v0.6.5.elf",
+              "desc": ""
+            },
+            {
+              "title": "pldmgr_v0.6.6",
+              "name": "pldmgr_v0.6.6.elf",
               "desc": ""
             },
             {
@@ -27,6 +37,16 @@
             {
               "title": "OnionHEN",
               "name": "OnionHEN.elf",
+              "desc": ""
+            },
+            {
+              "title": "OnionHEN_v1.0.0-beta3",
+              "name": "OnionHEN_v1.0.0-beta3.elf",
+              "desc": ""
+            },
+            {
+              "title": "nexHEN-PS5",
+              "name": "nexHEN-PS5.elf",
               "desc": ""
             }
           ]
@@ -80,6 +100,21 @@
               "title": "kstuff-ng_v1.01",
               "name": "kstuff-ng_v1.01.elf",
               "desc": ""
+            },
+            {
+              "title": "kstuff-ng_v1.02",
+              "name": "kstuff-ng_v1.02.elf",
+              "desc": ""
+            },
+            {
+              "title": "kstuff-ng_v1.03",
+              "name": "kstuff-ng_v1.03.elf",
+              "desc": ""
+            },
+            {
+              "title": "kstuff-ng_v1.04",
+              "name": "kstuff-ng_v1.04.elf",
+              "desc": ""
             }
           ]
         },
@@ -117,6 +152,11 @@
             {
               "title": "webkit-autoloader-installer_v0.8.3",
               "name": "webkit-autoloader-installer_v0.8.3.elf",
+              "desc": ""
+            },
+            {
+              "title": "webkit-autoloader-installer_v0.9.0",
+              "name": "webkit-autoloader-installer_v0.9.0.elf",
               "desc": ""
             },
             {
@@ -209,19 +249,9 @@
               "desc": "sajadsrc"
             },
             {
-              "title": "Loader toutes versions",
+              "title": "multi-version",
               "name": "ps5-linux-loader_TheRealRexo.elf",
               "desc": "TheRealRexo"
-            },
-            {
-              "title": "byepervisor_reborn",
-              "name": "byepervisor_reborn.elf",
-              "desc": ""
-            },
-            {
-              "title": "byepervisor_reborn-fix",
-              "name": "byepervisor_reborn-fix.elf",
-              "desc": ""
             }
           ]
         },
@@ -304,6 +334,27 @@
               "title": "Loader 10 à 13 - Pro - build 03.11",
               "name": "ps5-linux-loader-all10-13-20261103-pro_soniciso.elf",
               "desc": "Sonic_Iso"
+            }
+          ]
+        },
+        {
+          "id": "bypervisor",
+          "label": "bypervisor",
+          "tiles": [
+            {
+              "title": "byepervisor_reborn",
+              "name": "byepervisor_reborn.elf",
+              "desc": ""
+            },
+            {
+              "title": "byepervisor_reborn-fix",
+              "name": "byepervisor_reborn-fix.elf",
+              "desc": ""
+            },
+            {
+              "title": "ps5-bypervisor-9.40-all_Arksama",
+              "name": "ps5-bypervisor-9.40-all_Arksama.elf",
+              "desc": ""
             }
           ]
         }
