@@ -157,6 +157,11 @@ window.PAYLOAD_MODEL = {
               "desc": ""
             },
             {
+              "title": "webkit-autoloader-installer_v0.8.4",
+              "name": "webkit-autoloader-installer_v0.8.4.elf",
+              "desc": ""
+            },
+            {
               "title": "webkit-autoloader-installer_v0.9.0",
               "name": "webkit-autoloader-installer_v0.9.0.elf",
               "desc": ""
@@ -182,8 +187,13 @@ window.PAYLOAD_MODEL = {
               "desc": ""
             },
             {
-              "title": "webkit-autoloader-installer_v0.8.4",
-              "name": "webkit-autoloader-installer_v0.8.4.elf",
+              "title": "Host-PSM-ReLapse-v1.6.0-instala-host-en",
+              "name": "Host-PSM-ReLapse-v1.6.0-instala-host-en.elf",
+              "desc": ""
+            },
+            {
+              "title": "Host-PSM-ReLapse-v1.6.0-instala-host-pt",
+              "name": "Host-PSM-ReLapse-v1.6.0-instala-host-pt.elf",
               "desc": ""
             }
           ]
