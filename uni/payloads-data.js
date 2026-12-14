@@ -12,18 +12,8 @@ window.PAYLOAD_MODEL = {
           "label": "HEN",
           "tiles": [
             {
-              "title": "ps5-unified-autoloader-v0.1.7-abc3b82",
-              "name": "ps5-unified-autoloader-v0.1.7-abc3b82.elf",
-              "desc": ""
-            },
-            {
               "title": "ps5-unified-autoloader-v0.1.8-eb06156",
               "name": "ps5-unified-autoloader-v0.1.8-eb06156.elf",
-              "desc": ""
-            },
-            {
-              "title": "pldmgr_v0.6.5",
-              "name": "pldmgr_v0.6.5.elf",
               "desc": ""
             },
             {
@@ -37,18 +27,13 @@ window.PAYLOAD_MODEL = {
               "desc": ""
             },
             {
-              "title": "OnionHEN",
-              "name": "OnionHEN.elf",
+              "title": "nexHEN_v1.10",
+              "name": "nexHEN_v1.10.elf",
               "desc": ""
             },
             {
-              "title": "OnionHEN_v1.0.0-beta3",
-              "name": "OnionHEN_v1.0.0-beta3.elf",
-              "desc": ""
-            },
-            {
-              "title": "nexHEN-PS5",
-              "name": "nexHEN-PS5.elf",
+              "title": "OnionHEN_v1.0.0-beta8",
+              "name": "OnionHEN_v1.0.0-beta8.elf",
               "desc": ""
             }
           ]
@@ -147,43 +132,8 @@ window.PAYLOAD_MODEL = {
           "label": "Auto Installer",
           "tiles": [
             {
-              "title": "webkit-autoloader-installer_v0.7.1",
-              "name": "webkit-autoloader-installer_v0.7.1.elf",
-              "desc": ""
-            },
-            {
-              "title": "webkit-autoloader-installer_v0.8.3",
-              "name": "webkit-autoloader-installer_v0.8.3.elf",
-              "desc": ""
-            },
-            {
-              "title": "webkit-autoloader-installer_v0.8.4",
-              "name": "webkit-autoloader-installer_v0.8.4.elf",
-              "desc": ""
-            },
-            {
               "title": "webkit-autoloader-installer_v0.9.0",
               "name": "webkit-autoloader-installer_v0.9.0.elf",
-              "desc": ""
-            },
-            {
-              "title": "Host-PSM-pooP2JB-v1.2.0-instala-pldmgr-en",
-              "name": "Host-PSM-pooP2JB-v1.2.0-instala-pldmgr-en.elf",
-              "desc": ""
-            },
-            {
-              "title": "Host-PSM-pooP2JB-v1.2.0-instala-onionhen-en",
-              "name": "Host-PSM-pooP2JB-v1.2.0-instala-onionhen-en.elf",
-              "desc": ""
-            },
-            {
-              "title": "Host-PSM-ReLapse-v1.5.2-instala-host-en",
-              "name": "Host-PSM-ReLapse-v1.5.2-instala-host-en.elf",
-              "desc": ""
-            },
-            {
-              "title": "Host-PSM-ReLapse-v1.5.2-instala-host-pt",
-              "name": "Host-PSM-ReLapse-v1.5.2-instala-host-pt.elf",
               "desc": ""
             },
             {
@@ -208,18 +158,8 @@ window.PAYLOAD_MODEL = {
               "desc": ""
             },
             {
-              "title": "PS5 SMB",
-              "name": "ps5-smbd.elf",
-              "desc": "PS5 SMB"
-            },
-            {
-              "title": "zftpd-ps5-v1.7.0",
-              "name": "zftpd-ps5-v1.7.0.elf",
-              "desc": ""
-            },
-            {
-              "title": "zftpd-ps5-zhttp-v1.7.0",
-              "name": "zftpd-ps5-zhttp-v1.7.0.elf",
+              "title": "ps5-smbd_v03.0",
+              "name": "ps5-smbd_v03.0.elf",
               "desc": ""
             },
             {
@@ -239,8 +179,8 @@ window.PAYLOAD_MODEL = {
           "label": "File Manager",
           "tiles": [
             {
-              "title": "web-file-mgr-v1.13-rc2",
-              "name": "web-file-mgr-v1.13-rc2.elf",
+              "title": "web-file-mgr-v1.16",
+              "name": "web-file-mgr-v1.16.elf",
               "desc": ""
             }
           ]
@@ -398,6 +338,23 @@ window.PAYLOAD_MODEL = {
             {
               "title": "bazzite-bootc-loader-v3.0.4",
               "name": "bazzite-bootc-loader-v3.0.4.elf",
+              "desc": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "windows-loader",
+      "label": "Windows Loader",
+      "groups": [
+        {
+          "id": "windows-loader",
+          "label": "Windows Loader",
+          "tiles": [
+            {
+              "title": "PSWloader_v1.4-PRE1.1",
+              "name": "PSWloader_v1.4-PRE1.1.elf",
               "desc": ""
             }
           ]
