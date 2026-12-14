@@ -321,23 +321,8 @@ window.PAYLOAD_MODEL = {
           "label": "bazzite deck",
           "tiles": [
             {
-              "title": "bazzite-bootc-loader-v2.7.3",
-              "name": "bazzite-bootc-loader-v2.7.3.elf",
-              "desc": ""
-            },
-            {
-              "title": "bazzite-bootc-loader-v2.8",
-              "name": "bazzite-bootc-loader-v2.8.elf",
-              "desc": ""
-            },
-            {
-              "title": "bazzite-bootc-loader-v3.0",
-              "name": "bazzite-bootc-loader-v3.0.elf",
-              "desc": ""
-            },
-            {
-              "title": "bazzite-bootc-loader-v3.0.4",
-              "name": "bazzite-bootc-loader-v3.0.4.elf",
+              "title": "bazzite-bootc-loader-v3.5.5",
+              "name": "bazzite-bootc-loader-v3.5.5.elf",
               "desc": ""
             }
           ]
