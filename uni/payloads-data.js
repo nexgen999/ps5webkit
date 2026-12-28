@@ -22,18 +22,18 @@ window.PAYLOAD_MODEL = {
               "desc": ""
             },
             {
-              "title": "ProsperoMgr",
-              "name": "ProsperoMgr.elf",
+              "title": "ProsperoMgr_v1.2.2",
+              "name": "ProsperoMgr_v1.2.2.elf",
               "desc": ""
             },
             {
-              "title": "nexHEN_v1.10",
-              "name": "nexHEN_v1.10.elf",
+              "title": "OnionHEN_v1.0.0-beta9",
+              "name": "OnionHEN_v1.0.0-beta9.elf",
               "desc": ""
             },
             {
-              "title": "OnionHEN_v1.0.0-beta8",
-              "name": "OnionHEN_v1.0.0-beta8.elf",
+              "title": "nexHEN-PS5_v1.50",
+              "name": "nexHEN-PS5_v1.50.elf",
               "desc": ""
             }
           ]
@@ -102,6 +102,16 @@ window.PAYLOAD_MODEL = {
               "title": "kstuff-ng_v1.04",
               "name": "kstuff-ng_v1.04.elf",
               "desc": ""
+            },
+            {
+              "title": "kstuff-ng_v1.0.5",
+              "name": "kstuff-ng_v1.0.5.elf",
+              "desc": ""
+            },
+            {
+              "title": "kstuff-ng_v1.0.6",
+              "name": "kstuff-ng_v1.0.6.elf",
+              "desc": ""
             }
           ]
         },
@@ -117,6 +127,11 @@ window.PAYLOAD_MODEL = {
             {
               "title": "shadowmountplus_v1.7b12",
               "name": "shadowmountplus_v1.7b12.elf",
+              "desc": ""
+            },
+            {
+              "title": "shadowmountplus_v1.7b13",
+              "name": "shadowmountplus_v1.7b13.elf",
               "desc": ""
             }
           ]
@@ -153,8 +168,8 @@ window.PAYLOAD_MODEL = {
           "label": "Network",
           "tiles": [
             {
-              "title": "nanodns",
-              "name": "nanodns.elf",
+              "title": "nanodns_v0.4a",
+              "name": "nanodns_v0.4a.elf",
               "desc": ""
             },
             {
@@ -163,13 +178,18 @@ window.PAYLOAD_MODEL = {
               "desc": ""
             },
             {
-              "title": "zftpd-ps5-v1.7.1",
-              "name": "zftpd-ps5-v1.7.1.elf",
+              "title": "zftpd-ps5-v1.9.0-beta.5",
+              "name": "zftpd-ps5-v1.9.0-beta.5.elf",
               "desc": ""
             },
             {
-              "title": "zftpd-ps5-zhttp-v1.7.1",
-              "name": "zftpd-ps5-zhttp-v1.7.1.elf",
+              "title": "zftpd-ps5-zhttp-v1.9.0-beta.5",
+              "name": "zftpd-ps5-zhttp-v1.9.0-beta.5.elf",
+              "desc": ""
+            },
+            {
+              "title": "ftpsrv-ps5_v1.16.2-ng-drakmor",
+              "name": "ftpsrv-ps5_v1.16.2-ng-drakmor.elf",
               "desc": ""
             }
           ]
@@ -179,8 +199,8 @@ window.PAYLOAD_MODEL = {
           "label": "File Manager",
           "tiles": [
             {
-              "title": "web-file-mgr-v1.16",
-              "name": "web-file-mgr-v1.16.elf",
+              "title": "web-file-mgr-v1.18",
+              "name": "web-file-mgr-v1.18.elf",
               "desc": ""
             }
           ]
@@ -195,6 +215,11 @@ window.PAYLOAD_MODEL = {
           "id": "autres",
           "label": "Autres loaders",
           "tiles": [
+            {
+              "title": "ps5-linux-loader_v2.6",
+              "name": "ps5-linux-loader_v2.6.elf",
+              "desc": ""
+            },
             {
               "title": "Loader 11.60",
               "name": "ps5-linux-loader-11.60_sajadsrc.elf",
@@ -324,6 +349,11 @@ window.PAYLOAD_MODEL = {
               "title": "bazzite-bootc-loader-v3.5.5",
               "name": "bazzite-bootc-loader-v3.5.5.elf",
               "desc": ""
+            },
+            {
+              "title": "bazzite-bootc-loader-v3.5.24",
+              "name": "bazzite-bootc-loader-v3.5.24.elf",
+              "desc": ""
             }
           ]
         }
@@ -340,6 +370,11 @@ window.PAYLOAD_MODEL = {
             {
               "title": "PSWloader_v1.4-PRE1.1",
               "name": "PSWloader_v1.4-PRE1.1.elf",
+              "desc": ""
+            },
+            {
+              "title": "PSWloader_v1.4.3.2_Beta_r6.2.78",
+              "name": "PSWloader_v1.4.3.2_Beta_r6.2.78.elf",
               "desc": ""
             }
           ]
